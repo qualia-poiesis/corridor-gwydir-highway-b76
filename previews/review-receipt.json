@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 244608,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-gwydir-highway-b76\\dist\\corridor-gwydir-highway-b76.10d",
+    "path": "corridor-gwydir-highway-b76/dist/corridor-gwydir-highway-b76.10d",
     "sha256": "df973f9b2cd1d26c4634bbd2b5bbe1e3af1a6a7e7061bcdfa8e8750e4df06a3c"
   },
   "textures": {
     "asset_key": "outputs/corridor-gwydir-highway-b76.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-gwydir-highway-b76\\dist\\corridor-gwydir-highway-b76.hmc",
+    "hmc_path": "corridor-gwydir-highway-b76/dist/corridor-gwydir-highway-b76.hmc",
     "hmc_sha256": "45ffae873f878642e82d0d58a456c6e382cded0664de51ede14aac1319729a99",
     "requested": 0,
     "resident": 0
