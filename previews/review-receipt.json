@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      252.0,
-      8.479999542236328,
-      252.0
+      257.0177307128906,
+      8.528520584106445,
+      257.0177307128906
     ],
     "bounds_min": [
-      -252.0,
-      0.0,
-      -252.0
+      -257.0177307128906,
+      -0.01589583232998848,
+      -257.0177307128906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 1005.8433837890625,
+    "camera_distance": 1025.86962890625,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      4.239999771118164,
+      4.256312370300293,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 1005.8433837890625,
+    "requested_camera_distance": 1025.86962890625,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 1616,
-    "vertex_count": 820,
+    "triangle_count": 17760,
+    "vertex_count": 8892,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 34112,
-    "path": "\\/?/<workspace>/poiesis/corridor-gwydir-highway-b76/dist/corridor-gwydir-highway-b76.10d",
-    "sha256": "04ee3eceda692908972533a3d89bf494875f9f97ccfbb91c6d7b08906082a245"
+    "bytes": 244608,
+    "path": "\\\\?\\C:\\github\\poiesis\\corridor-gwydir-highway-b76\\dist\\corridor-gwydir-highway-b76.10d",
+    "sha256": "df973f9b2cd1d26c4634bbd2b5bbe1e3af1a6a7e7061bcdfa8e8750e4df06a3c"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/corridor-gwydir-highway-b76.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\corridor-gwydir-highway-b76\\dist\\corridor-gwydir-highway-b76.hmc",
+    "hmc_sha256": "45ffae873f878642e82d0d58a456c6e382cded0664de51ede14aac1319729a99",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 134662,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 664960,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "05d16d3a3528aec34299429f054d7799c8cfaba69c39c9dd0fa91f3d6168d3e0",
-      "width": 2048
+      "height": 768,
+      "sha256": "c77249850e3e4d262de48da74feeec1c4a4e5725c72ba4d656d1d4506d6bafea",
+      "width": 768
     },
     {
-      "bytes": 96449,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 662993,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "4875f73d4f404ab493908f3d3e79b0418b616a54029f320c09d85c92c111febd",
-      "width": 2048
+      "height": 768,
+      "sha256": "c81a6666cbab2f0ffd6e29892a17b96774c253d9f97eecf68d0fc9def697b3d7",
+      "width": 768
     },
     {
-      "bytes": 95044,
-      "camera_distance_applied": 1005.8433837890625,
-      "camera_distance_requested": 1005.8433837890625,
+      "bytes": 662847,
+      "camera_distance_applied": 1025.86962890625,
+      "camera_distance_requested": 1025.86962890625,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        4.239999771118164,
+        4.256312370300293,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "c648b13276dfdd5f80ba5984d82ea85bb8a92dffd1da76f809f56fb9e9fa8605",
-      "width": 2048
+      "height": 768,
+      "sha256": "07fd59b2b4a6cfaf57b63ba44f3b4847689fb099056288170ec4dfe2899cabb4",
+      "width": 768
     }
   ]
 }
